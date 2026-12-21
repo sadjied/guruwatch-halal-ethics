@@ -1,1 +1,6 @@
 db/stocks.sqlite*.bak
+Lib/
+Scripts/
+pyvenv.cfg
+db/*.sqlite-wal
+db/*.sqlite-shm
